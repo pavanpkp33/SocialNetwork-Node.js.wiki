@@ -9,10 +9,11 @@ Welcome to the SocialNetwork- Node js wiki!
 ***
 
 Please note that this repository contains server implementation code and also client interface.    
--Intuitive UI developed using HTML5, Bootstrap and Angular JS.
--Server side implementation is done using  Node JS.
--RESTful services has been developed to facilitate Client - Server communication for Node JS Server.
--MySQL is used as back-end to store user information.
+-Intuitive UI developed using HTML5, Bootstrap and Angular JS.  
+-Server side implementation is done using  Node JS.  
+-RESTful services has been developed to facilitate Client - Server communication for Node JS Server.  
+-MySQL is used as back-end to store user information.  
+
 
 Note: Java implementation for this server can be found [here](https://github.com/pavanpkp33/SocialNetwork-JavaServer) .  
 ## Prerequisites
